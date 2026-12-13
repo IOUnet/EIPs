@@ -1,0 +1,207 @@
+{
+  "profile": "MDFFT working draft v1 / document revision 0.1",
+  "warning": "Synthetic examples. Not contract execution or an endorsement of a deployed token.",
+  "domains": {
+    "attribute": "0x100613b6aafa31e7ecd2f3845d49823ef9f6419bd63941fc0be5627689b3416e",
+    "configuration": "0x54a7feec000fe0b68949fb15ffcb69e8d93435bc7c71289382a3c71283d34bf9",
+    "assessment": "0x21fae4b5f624fb2d4beaa1a500ae3fd64027bee9cf8a9c38bfe5e1a3746ef52b",
+    "stake": "0x27892dde5da879d5e4e377f1bfef2b715c4aa59f7460c456fdccc2cc4e0c4fab",
+    "burn": "0x74e1cb820b9bcc532affd7826477c9a2bbc92bbaed0431885db4a8dbf27db93a"
+  },
+  "schemas": [
+    {
+      "keyText": "delivery.on_time",
+      "key": "0xa06feea474c67334ffdb980c6cc475d4b9c886bb21c7efa2c79346fddbb261d8",
+      "valueType": 2,
+      "decimals": 4,
+      "unitText": "fraction",
+      "unit": "0x79217d4019da080e2a1bea09a995e01ea325adfa4965a510d063c7900629712d",
+      "definition": "Fraction of completed deliveries on time in the observation window named by contextId.",
+      "definitionHash": "0x6cb1172a3d3d7624658fd6afa52102824717b06596f6ff938e1e4c13f2c7263d",
+      "attributeId": "0xdc39040425d38bb9830a3311532311b7096098eb07dbfcbac21ea2d511103a4b",
+      "integerValue": 9600,
+      "value": "0x0000000000000000000000000000000000000000000000000000000000002580"
+    },
+    {
+      "keyText": "product.quality",
+      "key": "0x06aaaea654156edf50aeb344a38f30994c3a9511d0e3d03014e65b20a8cb7b95",
+      "valueType": 1,
+      "decimals": 2,
+      "unitText": "rating",
+      "unit": "0xbcc8acaad6f81805673bdd7232014bcea368c964127c3c7fa373c10f21b739a9",
+      "definition": "Reviewer quality score from -100.00 to 100.00 for the delivery named by contextId.",
+      "definitionHash": "0x5e305723b3af478568c68501d5ce576042065582475ca8e5f6949335b169c5fb",
+      "attributeId": "0x1113b0caf575ecbb27aee1fd625d92894672209d766520cc001fcffceb178583",
+      "integerValue": -250,
+      "value": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff06"
+    }
+  ],
+  "configuration": {
+    "qualities": [
+      {
+        "attributeId": "0x1113b0caf575ecbb27aee1fd625d92894672209d766520cc001fcffceb178583",
+        "value": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff06"
+      },
+      {
+        "attributeId": "0xdc39040425d38bb9830a3311532311b7096098eb07dbfcbac21ea2d511103a4b",
+        "value": "0x0000000000000000000000000000000000000000000000000000000000002580"
+      }
+    ],
+    "abiEncoding": "0x54a7feec000fe0b68949fb15ffcb69e8d93435bc7c71289382a3c71283d34bf9000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000021113b0caf575ecbb27aee1fd625d92894672209d766520cc001fcffceb178583ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff06dc39040425d38bb9830a3311532311b7096098eb07dbfcbac21ea2d511103a4b0000000000000000000000000000000000000000000000000000000000002580",
+    "hash": "0xcfc482ef232887fde30551662a08dc010f1a3a55ce94b93e9a26f1566ab4d275"
+  },
+  "records": {
+    "chainId": 1,
+    "tokenAddress": "0x1111111111111111111111111111111111111111",
+    "nonce": 1,
+    "assessmentId": "0xda4edf5db6ad9ea4108c5261156ee8de129aec2f54654fa4d1e1ca676ab481fd",
+    "stakeId": "0x702ef5130d906ac6ebc4144c9d04e4a320d9de5ccfc06395688c017cbfd27ea5",
+    "burnId": "0x897d83c622f1ba4e71136eb83c1a5ba859cf9d029ed18ff102f7c6de6fd8bf63"
+  },
+  "interfaces": {
+    "IERC165": {
+      "id": "0x01ffc9a7",
+      "functions": [
+        {
+          "signature": "supportsInterface(bytes4)",
+          "selector": "0x01ffc9a7"
+        }
+      ]
+    },
+    "IERC20": {
+      "id": "0x36372b07",
+      "functions": [
+        {
+          "signature": "totalSupply()",
+          "selector": "0x18160ddd"
+        },
+        {
+          "signature": "balanceOf(address)",
+          "selector": "0x70a08231"
+        },
+        {
+          "signature": "transfer(address,uint256)",
+          "selector": "0xa9059cbb"
+        },
+        {
+          "signature": "allowance(address,address)",
+          "selector": "0xdd62ed3e"
+        },
+        {
+          "signature": "approve(address,uint256)",
+          "selector": "0x095ea7b3"
+        },
+        {
+          "signature": "transferFrom(address,address,uint256)",
+          "selector": "0x23b872dd"
+        }
+      ]
+    },
+    "IMDFFTQualities": {
+      "id": "0xa9b0f5ff",
+      "functions": [
+        {
+          "signature": "registerAttribute((bytes32,uint8,int8,bytes32,bytes32))",
+          "selector": "0xa0c5c75b"
+        },
+        {
+          "signature": "getAttributeSchema(bytes32)",
+          "selector": "0x5cd93afd"
+        },
+        {
+          "signature": "registerConfiguration((bytes32,bytes32)[])",
+          "selector": "0xb00e1aef"
+        },
+        {
+          "signature": "getConfiguration(bytes32)",
+          "selector": "0x9283ae3a"
+        },
+        {
+          "signature": "getQuality(address,bytes32)",
+          "selector": "0x7721bc8c"
+        }
+      ]
+    },
+    "IMDFFTFeedback": {
+      "id": "0x7cc9be67",
+      "functions": [
+        {
+          "signature": "submitFeedback((bytes32,bytes32,bytes32,bytes32,address),bytes)",
+          "selector": "0xff824bdf"
+        },
+        {
+          "signature": "getAssessment(bytes32)",
+          "selector": "0x8255343c"
+        },
+        {
+          "signature": "latestReceiptAssessment(address,address,bytes32)",
+          "selector": "0x011ec184"
+        }
+      ]
+    },
+    "IMDFFTReceiptVerifier": {
+      "id": "0xecd9257b",
+      "functions": [
+        {
+          "signature": "verifyFeedback(address,address,bytes32,bytes32,bytes32,bytes)",
+          "selector": "0xecd9257b"
+        }
+      ]
+    },
+    "IMDFFTStaking": {
+      "id": "0xa8543068",
+      "functions": [
+        {
+          "signature": "isCollateralSupported(address)",
+          "selector": "0xfa6bd2ee"
+        },
+        {
+          "signature": "stakeForAssessment(bytes32,(address,uint256,address,address,uint64,uint64,bytes32,uint8,bool))",
+          "selector": "0x81111c4d"
+        },
+        {
+          "signature": "getStake(bytes32)",
+          "selector": "0xe765c122"
+        },
+        {
+          "signature": "resolveStake(bytes32,uint8,bytes32)",
+          "selector": "0xa3d8143b"
+        },
+        {
+          "signature": "expireStake(bytes32)",
+          "selector": "0x2eccdd5b"
+        },
+        {
+          "signature": "withdrawStake(bytes32)",
+          "selector": "0xb95ff689"
+        }
+      ]
+    },
+    "IMDFFTBurning": {
+      "id": "0x3fb52bfd",
+      "functions": [
+        {
+          "signature": "burnForAssessment(bytes32,uint256)",
+          "selector": "0x4da5e5e6"
+        },
+        {
+          "signature": "getBurn(bytes32)",
+          "selector": "0xe4408e46"
+        },
+        {
+          "signature": "burnedForAssessment(bytes32)",
+          "selector": "0x9650405d"
+        }
+      ]
+    },
+    "IMDFFT": {
+      "id": "0x8cbf51cd",
+      "functions": [
+        {
+          "signature": "mdfftVersion()",
+          "selector": "0x8cbf51cd"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+test_bad_bytes32 (__main__.AttributeTests.test_bad_bytes32) ... ok
+test_boolean_nonzero_scale_rejected (__main__.AttributeTests.test_boolean_nonzero_scale_rejected) ... ok
+test_definition_change (__main__.AttributeTests.test_definition_change) ... ok
+test_opaque_nonzero_scale_rejected (__main__.AttributeTests.test_opaque_nonzero_scale_rejected) ... ok
+test_out_of_range_scales (__main__.AttributeTests.test_out_of_range_scales) ... ok
+test_scale_boundaries (__main__.AttributeTests.test_scale_boundaries) ... ok
+test_scale_change (__main__.AttributeTests.test_scale_change) ... ok
+test_schema_vectors (__main__.AttributeTests.test_schema_vectors) ... ok
+test_signed_scale_abi_word (__main__.AttributeTests.test_signed_scale_abi_word) ... ok
+test_unknown_type (__main__.AttributeTests.test_unknown_type) ... ok
+test_zero_definition (__main__.AttributeTests.test_zero_definition) ... ok
+test_zero_key (__main__.AttributeTests.test_zero_key) ... ok
+test_abi_bytes (__main__.ConfigurationTests.test_abi_bytes) ... ok
+test_duplicates_rejected (__main__.ConfigurationTests.test_duplicates_rejected) ... ok
+test_empty_rejected (__main__.ConfigurationTests.test_empty_rejected) ... ok
+test_known_vector (__main__.ConfigurationTests.test_known_vector) ... ok
+test_maximum_size (__main__.ConfigurationTests.test_maximum_size) ... ok
+test_one_coordinate (__main__.ConfigurationTests.test_one_coordinate) ... ok
+test_oversize_rejected (__main__.ConfigurationTests.test_oversize_rejected) ... ok
+test_unsorted_rejected (__main__.ConfigurationTests.test_unsorted_rejected) ... ok
+test_value_change (__main__.ConfigurationTests.test_value_change) ... ok
+test_chain_separation (__main__.DomainTests.test_chain_separation) ... ok
+test_contract_separation (__main__.DomainTests.test_contract_separation) ... ok
+test_family_separation (__main__.DomainTests.test_family_separation) ... ok
+test_nonce_separation (__main__.DomainTests.test_nonce_separation) ... ok
+test_record_vectors (__main__.DomainTests.test_record_vectors) ... ok
+test_zero_nonce_rejected (__main__.DomainTests.test_zero_nonce_rejected) ... ok
+test_header_and_sections (__main__.DraftConsistencyTests.test_header_and_sections) ... ok
+test_integer_bounds (__main__.DraftConsistencyTests.test_integer_bounds) ... ok
+test_interface_ids_match_document (__main__.DraftConsistencyTests.test_interface_ids_match_document) ... ok
+test_no_selector_collisions (__main__.DraftConsistencyTests.test_no_selector_collisions) ... ok
+test_submission_placeholders_are_explicit (__main__.DraftConsistencyTests.test_submission_placeholders_are_explicit) ... ok
+test_abc (__main__.KeccakKnownAnswerTests.test_abc) ... ok
+test_empty (__main__.KeccakKnownAnswerTests.test_empty) ... ok
+test_erc165 (__main__.KeccakKnownAnswerTests.test_erc165) ... ok
+test_erc20 (__main__.KeccakKnownAnswerTests.test_erc20) ... ok
+test_not_sha3 (__main__.KeccakKnownAnswerTests.test_not_sha3) ... ok
+test_transfer_selector (__main__.KeccakKnownAnswerTests.test_transfer_selector) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.066s
+
+OK
