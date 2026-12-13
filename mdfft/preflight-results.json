@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-13",
+  "revision": "0.2",
+  "scope": "Local static self-review, NOT official eipw or EVM testing",
+  "abi_interfaces_parsed": 8,
+  "abi_function_declarations_checked": 26,
+  "abi_signature_lists_match": true,
+  "interface_ids_match": true,
+  "title_characters": 40,
+  "description_characters": 129,
+  "top_level_sections": 9,
+  "mandatory_section_order_checked": true,
+  "linked_assets_present": [
+    "../assets/eip-draft_mdfft/IMDFFT.sol",
+    "../assets/eip-draft_mdfft/test-vectors.json",
+    "../assets/eip-draft_mdfft/encoding_reference.py",
+    "../assets/eip-draft_mdfft/test_encoding.py"
+  ],
+  "normative_dependencies": [
+    "20",
+    "165"
+  ],
+  "relative_proposal_links_require_upstream_merged_corpus": [
+    "./eip-1155.md",
+    "./eip-165.md",
+    "./eip-20.md",
+    "./eip-3525.md",
+    "./eip-4974.md",
+    "./eip-5679.md",
+    "./eip-6909.md",
+    "./eip-7508.md",
+    "./eip-8004.md"
+  ],
+  "metadata_readiness": "BLOCKED",
+  "expected_official_validation_obstacles": [
+    "AUTHOR_UNCONFIRMED",
+    "DISCUSSION_URL_MISSING",
+    "NUMBER_PENDING_EDITOR_ASSIGNMENT_NOT_SELF_ALLOCATED"
+  ],
+  "official_eipw_run": false,
+  "solidity_compilation_run": false,
+  "evm_tests_run": false,
+  "proposal_sha256": "bf436b40249a7ba0160e2cf92addced2686cbcef42c16450b85b55a3c6508c14"
+}
